@@ -1,0 +1,144 @@
+<!-- 
+  إعداد الطالبة: فاطمة حاتم
+  المهمة 1: بناء صفحة هبوط (Landing Page) باستخدام Flexbox و CSS Grid
+-->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechLaunch - المنصة الحديثة لمطوري الويب</title>
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+  <!-- TODO 1: شريط تنقل ثابت باستخدام Flexbox -->
+  <header class="navbar">
+    <a href="#" class="logo">TechLaunch</a>
+    <nav class="nav-links">
+      <a href="#hero">الرئيسية</a>
+      <a href="#features">المميزات</a>
+      <a href="#testimonials">الآراء</a>
+      <a href="#footer">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- TODO 2: القسم الرئيسي (Hero) -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1>اصنع شيئًا مذهلًا</h1>
+      <p>المنصة الحديثة لمطوري الويب. أطلق مشاريعك أسرع، وتوسّع بشكل أفضل، وأسعد مستخدميك.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-primary">ابدأ الآن</a>
+        <a href="#features" class="btn btn-secondary">اعرف المزيد</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TODO 3: قسم المميزات (شبكة من 3 أعمدة) -->
+  <section id="features" class="features-section">
+    <div class="section-header">
+      <h2>لماذا تختارنا</h2>
+      <p>كل ما تحتاجه لبناء مواقع حديثة</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>سريع كالبرق</h3>
+        <p>أداء محسّن يتم تحميله في أجزاء من الثانية. سيحب مستخدموك هذه السرعة.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>آمن من البداية</h3>
+        <p>حماية بمستوى الشركات الكبرى في كل طبقة. نَم مطمئنًا.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🚀</div>
+        <h3>سهل النشر</h3>
+        <p>نشر بنقرة واحدة على أي مزود سحابي. لا تحتاج إلى خبرة في DevOps.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TODO 4: آراء العملاء (صف Flexbox) -->
+  <section id="testimonials" class="testimonials-section">
+    <div class="section-header">
+      <h2>ماذا يقول الناس</h2>
+    </div>
+
+    <div class="testimonials-row">
+      <div class="testimonial-card">
+        <p class="quote">"غيّرت هذه المنصة طريقة بنائنا للمنتجات. انخفض وقت التطوير لدينا إلى النصف."</p>
+        <div class="author">
+          <div class="avatar" aria-label="صورة شخصية">س</div>
+          <div class="author-info">
+            <h4>سارة جونسون</h4>
+            <span>المديرة التقنية، TechCorp</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="quote">"أفضل تجربة تطوير مررت بها. مرتبة، سهلة الفهم، وقوية."</p>
+        <div class="author">
+          <div class="avatar" aria-label="صورة شخصية">أ</div>
+          <div class="author-info">
+            <h4>أحمد حسن</h4>
+            <span>كبير المطورين، StartupXYZ</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="quote">"نقلنا بنيتنا التقنية كاملة خلال عطلة نهاية أسبوع واحدة. توثيق رائع!"</p>
+        <div class="author">
+          <div class="avatar" aria-label="صورة شخصية">م</div>
+          <div class="author-info">
+            <h4>ماريا غارسيا</h4>
+            <span>المؤسِّسة، WebFlow</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TODO 5: التذييل (شبكة من 3 أعمدة) -->
+  <footer id="footer" class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>روابط سريعة</h3>
+        <ul>
+          <li><a href="#hero">الرئيسية</a></li>
+          <li><a href="#features">المميزات</a></li>
+          <li><a href="#">الأسعار</a></li>
+          <li><a href="#">التوثيق</a></li>
+          <li><a href="#">المدونة</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>من نحن</h3>
+        <p>TechLaunch منصة حديثة لتطوير الويب، صُممت للمطورين الذين يهتمون بالسرعة والأمان والبساطة. تأسست عام 2024.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>تواصل معنا</h3>
+        <ul>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#">Discord</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 TechLaunch. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

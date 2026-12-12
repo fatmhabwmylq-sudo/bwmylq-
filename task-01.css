@@ -1,0 +1,193 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0b1120;
+  color: #f8fafc;
+  line-height: 1.6;
+}
+
+/* المهمة 1: شريط التنقل باستخدام Flexbox */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 50px;
+  background-color: rgba(11, 17, 32, 0.95);
+  border-bottom: 1px solid #1e293b;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+/* المهمة 2: القسم الرئيسي (Hero) */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #94a3b8;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #38bdf8;
+  color: #0f172a;
+}
+
+.btn-secondary {
+  border: 1px solid #334155;
+  color: #f8fafc;
+}
+
+/* المهمة 3: قسم المميزات (شبكة من 3 أعمدة) */
+.features-section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.feature-card {
+  background-color: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.feature-card span {
+  font-size: 2rem;
+}
+
+.feature-card h3 {
+  margin: 15px 0 10px;
+}
+
+.feature-card p {
+  color: #94a3b8;
+}
+
+/* المهمة 4: آراء العملاء (صف Flexbox) */
+.testimonials-section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.testimonials-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.testimonial-card {
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 350px;
+  flex: 1 1 300px;
+  text-align: right;
+}
+
+.testimonial-card p {
+  margin-bottom: 15px;
+  color: #e2e8f0;
+}
+
+.testimonial-card span {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+/* المهمة 5: التذييل (شبكة من 3 أعمدة) */
+.footer {
+  background-color: #020617;
+  padding: 60px 50px 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.footer-col h3, .footer-col h4 {
+  margin-bottom: 15px;
+}
+
+.footer-col p {
+  color: #94a3b8;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col li {
+  margin-bottom: 8px;
+}
+
+.footer-col a {
+  color: #94a3b8;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #1e293b;
+  color: #64748b;
+  font-size: 0.9rem;
+}
