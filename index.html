@@ -1,140 +1,135 @@
-<!-- 
-  إعداد الطالبة: فاطمة حاتم
-  المهمة 1: بناء صفحة هبوط (Landing Page) باستخدام Flexbox و CSS Grid
--->
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TechLaunch - المنصة الحديثة لمطوري الويب</title>
-  <link rel="stylesheet" href="landing.css">
+  <title>TechLaunch - اصنع شيئاً مذهلاً</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background-color: #0b1120; color: #f8fafc; line-height: 1.6; }
+    .navbar { display: flex; justify-content: space-between; align-items: center; position: fixed; top: 0; width: 100%; padding: 15px 50px; background-color: rgba(11, 17, 32, 0.95); border-bottom: 1px solid #1e293b; z-index: 1000; }
+    .logo { font-size: 1.5rem; font-weight: bold; color: #38bdf8; }
+    .nav-links { display: flex; list-style: none; gap: 25px; }
+    .nav-links a { color: #e2e8f0; text-decoration: none; }
+    .hero { display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100vh; text-align: center; padding: 0 20px; }
+    .hero h1 { font-size: 3rem; margin-bottom: 15px; }
+    .hero p { color: #94a3b8; max-width: 600px; margin-bottom: 30px; }
+    .hero-buttons { display: flex; gap: 15px; }
+    .btn { padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+    .btn-primary { background-color: #38bdf8; color: #0f172a; }
+    .btn-secondary { border: 1px solid #334155; color: #f8fafc; }
+    .features-section { padding: 80px 50px; text-align: center; }
+    .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; margin-top: 40px; }
+    .feature-card { background-color: #1e293b; padding: 30px; border-radius: 12px; }
+    .feature-card span { font-size: 2rem; }
+    .feature-card h3 { margin: 15px 0 10px; }
+    .feature-card p { color: #94a3b8; }
+    .testimonials-section { padding: 80px 50px; text-align: center; }
+    .testimonials-container { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin-top: 40px; }
+    .testimonial-card { background-color: #1e293b; padding: 25px; border-radius: 12px; max-width: 350px; flex: 1 1 300px; text-align: right; }
+    .testimonial-card p { margin-bottom: 15px; color: #e2e8f0; }
+    .testimonial-card span { color: #94a3b8; font-size: 0.9rem; }
+    .footer { background-color: #020617; padding: 60px 50px 20px; }
+    .footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    .footer-col h3, .footer-col h4 { margin-bottom: 15px; }
+    .footer-col p { color: #94a3b8; }
+    .footer-col ul { list-style: none; }
+    .footer-col li { margin-bottom: 8px; }
+    .footer-col a { color: #94a3b8; text-decoration: none; }
+    .footer-bottom { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #1e293b; color: #64748b; font-size: 0.9rem; }
+  </style>
 </head>
 <body>
 
-  <!-- TODO 1: شريط تنقل ثابت باستخدام Flexbox -->
-  <header class="navbar">
-    <a href="#" class="logo">TechLaunch</a>
-    <nav class="nav-links">
-      <a href="#hero">الرئيسية</a>
-      <a href="#features">المميزات</a>
-      <a href="#testimonials">الآراء</a>
-      <a href="#footer">تواصل معنا</a>
-    </nav>
+  <nav class="navbar">
+    <div class="logo">TechLaunch</div>
+    <ul class="nav-links">
+      <li><a href="#hero">الرئيسية</a></li>
+      <li><a href="#features">المميزات</a></li>
+      <li><a href="#testimonials">الآراء</a></li>
+      <li><a href="#footer">تواصل معنا</a></li>
+    </ul>
+  </nav>
+
+  <header id="hero" class="hero">
+    <h1>اصنع شيئاً مذهلاً</h1>
+    <p>المنصة الحديثة لمطوري الويب. أطلق مشروعك أسرع وتوسع بشكل أفضل وأسعد مستخدميك.</p>
+    <div class="hero-buttons">
+      <a href="#features" class="btn btn-primary">ابدأ الآن</a>
+      <a href="#testimonials" class="btn btn-secondary">اعرف المزيد</a>
+    </div>
   </header>
 
-  <!-- TODO 2: القسم الرئيسي (Hero) -->
-  <section id="hero" class="hero">
-    <div class="hero-content">
-      <h1>اصنع شيئًا مذهلًا</h1>
-      <p>المنصة الحديثة لمطوري الويب. أطلق مشاريعك أسرع، وتوسّع بشكل أفضل، وأسعد مستخدميك.</p>
-      <div class="hero-buttons">
-        <a href="#" class="btn btn-primary">ابدأ الآن</a>
-        <a href="#features" class="btn btn-secondary">اعرف المزيد</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- TODO 3: قسم المميزات (شبكة من 3 أعمدة) -->
   <section id="features" class="features-section">
-    <div class="section-header">
-      <h2>لماذا تختارنا</h2>
-      <p>كل ما تحتاجه لبناء مواقع حديثة</p>
-    </div>
-
+    <h2>لماذا تختارنا</h2>
+    <p>كل ما تحتاجه لبناء مواقع حديثة</p>
     <div class="features-grid">
       <div class="feature-card">
-        <div class="feature-icon">⚡</div>
+        <span>⚡</span>
         <h3>سريع كالبرق</h3>
-        <p>أداء محسّن يتم تحميله في أجزاء من الثانية. سيحب مستخدموك هذه السرعة.</p>
+        <p>أداء محسن يتم تحميله في أجزاء من الثانية. سيحب مستخدموك هذه السرعة.</p>
       </div>
-
       <div class="feature-card">
-        <div class="feature-icon">🔒</div>
+        <span>🔒</span>
         <h3>آمن من البداية</h3>
-        <p>حماية بمستوى الشركات الكبرى في كل طبقة. نَم مطمئنًا.</p>
+        <p>حماية بمستوى الشركات الكبرى في كل طبقة. تم بناؤها للثقة.</p>
       </div>
-
       <div class="feature-card">
-        <div class="feature-icon">🚀</div>
-        <h3>سهل النشر</h3>
-        <p>نشر بنقرة واحدة على أي مزود سحابي. لا تحتاج إلى خبرة في DevOps.</p>
+        <span>🚀</span>
+        <h3>نشر سهل</h3>
+        <p>انشر بنقرة واحدة على أي مزود سحابي. لا تحتاج إلى خبرة في DevOps.</p>
       </div>
     </div>
   </section>
 
-  <!-- TODO 4: آراء العملاء (صف Flexbox) -->
   <section id="testimonials" class="testimonials-section">
-    <div class="section-header">
-      <h2>ماذا يقول الناس</h2>
-    </div>
-
-    <div class="testimonials-row">
+    <h2>ماذا يقول الناس</h2>
+    <div class="testimonials-container">
       <div class="testimonial-card">
-        <p class="quote">"غيّرت هذه المنصة طريقة بنائنا للمنتجات. انخفض وقت التطوير لدينا إلى النصف."</p>
-        <div class="author">
-          <div class="avatar" aria-label="صورة شخصية">س</div>
-          <div class="author-info">
-            <h4>سارة جونسون</h4>
-            <span>المديرة التقنية، TechCorp</span>
-          </div>
-        </div>
+        <p>"غيرت هذه المنصة طريقة بنائنا للمنتجات. انخفض وقت التطوير لدينا إلى النصف."</p>
+        <h4>سارة جونسون</h4>
+        <span>المديرة التقنية، TechCorp</span>
       </div>
-
       <div class="testimonial-card">
-        <p class="quote">"أفضل تجربة تطوير مررت بها. مرتبة، سهلة الفهم، وقوية."</p>
-        <div class="author">
-          <div class="avatar" aria-label="صورة شخصية">أ</div>
-          <div class="author-info">
-            <h4>أحمد حسن</h4>
-            <span>كبير المطورين، StartupXYZ</span>
-          </div>
-        </div>
+        <p>"أفضل تجربة تطوير مررت بها. موثوقة وسهلة الفهم وقوية."</p>
+        <h4>أحمد حسن</h4>
+        <span>كبير المطورين، StartupXYZ</span>
       </div>
-
       <div class="testimonial-card">
-        <p class="quote">"نقلنا بنيتنا التقنية كاملة خلال عطلة نهاية أسبوع واحدة. توثيق رائع!"</p>
-        <div class="author">
-          <div class="avatar" aria-label="صورة شخصية">م</div>
-          <div class="author-info">
-            <h4>ماريا غارسيا</h4>
-            <span>المؤسِّسة، WebFlow</span>
-          </div>
-        </div>
+        <p>"نقلنا بنيتنا التحتية كاملة خلال نهاية أسبوع واحدة. توثيق رائع!"</p>
+        <h4>إميلي تشين</h4>
+        <span>قائدة الهندسة، WebFlow</span>
       </div>
     </div>
   </section>
 
-  <!-- TODO 5: التذييل (شبكة من 3 أعمدة) -->
   <footer id="footer" class="footer">
     <div class="footer-grid">
       <div class="footer-col">
-        <h3>روابط سريعة</h3>
+        <h3>TechLaunch</h3>
+        <p>منصة حديثة لتطوير الويب مصممة للمطورين الذين يهتمون بالسرعة والأمان والبساطة. تأسست عام 2024.</p>
+      </div>
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
         <ul>
           <li><a href="#hero">الرئيسية</a></li>
           <li><a href="#features">المميزات</a></li>
-          <li><a href="#">الأسعار</a></li>
-          <li><a href="#">التوثيق</a></li>
-          <li><a href="#">المدونة</a></li>
+          <li><a href="#pricing">الأسعار</a></li>
+          <li><a href="#docs">التوثيق</a></li>
+          <li><a href="#blog">المدونة</a></li>
+          <li><a href="#about">من نحن</a></li>
         </ul>
       </div>
-
       <div class="footer-col">
-        <h3>من نحن</h3>
-        <p>TechLaunch منصة حديثة لتطوير الويب، صُممت للمطورين الذين يهتمون بالسرعة والأمان والبساطة. تأسست عام 2024.</p>
-      </div>
-
-      <div class="footer-col">
-        <h3>تواصل معنا</h3>
+        <h4>تواصل معنا</h4>
         <ul>
           <li><a href="#">Twitter</a></li>
-          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">LinkedIn</a></li>
           <li><a href="#">Discord</a></li>
         </ul>
       </div>
     </div>
-
     <div class="footer-bottom">
       <p>© 2026 TechLaunch. جميع الحقوق محفوظة.</p>
     </div>
